@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MaterialScout Demo</title>
+  </head>
+  <body>
+    <div id="root">
+      <p style="font-family: sans-serif; padding: 24px">Запускаю демо… Если вы открыли этот файл двойным кликом, готовая сборка будет открыта из папки <b>dist</b>.</p>
+    </div>
+    <script>
+      if (window.location.protocol === 'file:' && !window.location.pathname.endsWith('/dist/index.html')) {
+        window.location.replace(new URL('./dist/index.html', window.location.href).href);
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
